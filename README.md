@@ -2,16 +2,6 @@
 
 A responsive technology-store landing page built with HTML and CSS. The project demonstrates external stylesheets, selectors, pseudo-classes, pseudo-elements, layout with Flexbox and Grid, hover effects, and mobile responsiveness.
 
-## Preview
-
-Open `index.html` in a browser, or use a local server:
-
-```powershell
-python -m http.server 5500
-```
-
-Then visit `http://localhost:5500`.
-
 ## Features
 
 - Responsive header and navigation
@@ -25,17 +15,15 @@ Then visit `http://localhost:5500`.
 
 ## Project Structure
 
-```text
 CSS-Assignment-1/
 ├── index.html
 ├── CSS/
-│   └── style.css
+│ └── style.css
 ├── IMAGES/
 ├── SCREENSHOTS/
 ├── ANSWERS.md
 ├── SUBMISSION.md
 └── README.md
-```
 
 ## CSS Topics Practiced
 
